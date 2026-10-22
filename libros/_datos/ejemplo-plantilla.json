@@ -1,0 +1,64 @@
+{
+  "publicar": false,
+  "slug": "ejemplo-plantilla",
+  "idioma": "es",
+  "tipo": "Libro",
+  "coleccion": "Libros EPIC",
+  "titulo": "Libro de ejemplo — plantilla",
+  "subtitulo": "Datos ficticios para probar el sistema de fichas de EPIC",
+  "isbn": "978-9942-00-000-0",
+  "doi": "10.0000/ejemplo-no-valido",
+  "zenodo": "https://zenodo.org/records/0000000",
+  "anio": 2026,
+  "fecha_publicacion": "2026-01-15",
+  "edicion": 1,
+  "paginas": 1,
+  "ciudad": "Jipijapa, Ecuador",
+  "editorial": "EPIC",
+  "autores": [
+    {
+      "nombres": "Nombre Ficticio",
+      "apellidos": "Apellido de Ejemplo",
+      "orcid": "0000-0000-0000-0000",
+      "afiliacion": "Institución de ejemplo (no existe)",
+      "pais": "País de ejemplo",
+      "correo": "autor@ejemplo.invalid"
+    },
+    {
+      "nombres": "Segunda Persona",
+      "apellidos": "Ficticia",
+      "afiliacion": "Otra institución de ejemplo (no existe)",
+      "pais": "País de ejemplo"
+    }
+  ],
+  "resumen": {
+    "es": "Este es un resumen ficticio. Sirve únicamente para comprobar que la ficha muestra bien el texto, los párrafos y el selector de idioma.\n\nNo describe ninguna obra real, y ni el ISBN, ni el DOI, ni los autores de esta página existen.",
+    "en": "This is a fictitious abstract. It only exists to check that the record page renders text, paragraphs and the language selector correctly.\n\nIt does not describe any real work, and neither the ISBN, the DOI nor the authors on this page exist."
+  },
+  "palabras_clave": {
+    "es": [
+      "ejemplo",
+      "plantilla",
+      "datos ficticios"
+    ],
+    "en": [
+      "example",
+      "template",
+      "fictitious data"
+    ]
+  },
+  "licencia": "CC-BY-4.0",
+  "revision_pares": {
+    "modalidad": "doble ciego",
+    "pares_externos": 2,
+    "fecha_aceptacion": "2025-12-01"
+  },
+  "portada": "portada.svg",
+  "archivo": {
+    "nombre": "978-9942-00-000-0.pdf",
+    "bytes": 729,
+    "formato": "PDF",
+    "sha256": "d8e8b19a0e48deb8cdd32da63fd90a96062bb3a785d3f460882806d56dc552c0"
+  },
+  "fecha_actualizacion": "2026-01-15"
+}
