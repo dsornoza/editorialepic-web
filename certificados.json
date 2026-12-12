@@ -46,6 +46,48 @@
       "tipo": "Certificado de integrante del Consejo Editorial",
       "fecha": "2026-10-26",
       "titular": "César Arturo Ramírez Dolores"
+    },
+    {
+      "id": "EPIC-2026-AC-0001",
+      "tipo": "Carta de aceptación",
+      "fecha": "2026-12-11",
+      "titulo": "Planificación de Obras Civiles: Equidad, Participación Ciudadana e Inclusión",
+      "autores": [
+        "Daniel David Carvajal Rivadeneira",
+        "Angie Elizabeth Veliz Saltos",
+        "Freddy Humberto Guillén Morales",
+        "Axel Giovanni Yépez Von Lippke",
+        "Verónica Pilar Indacochea Narváez",
+        "Manuel Octavio Cordero Garcés",
+        "Ivanova Claribel Orejuela Mendoza",
+        "Daniel David Carvajal Aray"
+      ]
+    },
+    {
+      "id": "EPIC-2026-AR-0001",
+      "tipo": "Certificado de arbitraje",
+      "fecha": "2026-12-11",
+      "titulo": "Planificación de Obras Civiles: Equidad, Participación Ciudadana e Inclusión",
+      "autores": [
+        "Daniel David Carvajal Rivadeneira",
+        "Angie Elizabeth Veliz Saltos",
+        "Freddy Humberto Guillén Morales",
+        "Axel Giovanni Yépez Von Lippke",
+        "Verónica Pilar Indacochea Narváez",
+        "Manuel Octavio Cordero Garcés",
+        "Ivanova Claribel Orejuela Mendoza",
+        "Daniel David Carvajal Aray"
+      ]
+    },
+    {
+      "id": "EPIC-2026-RV-0001",
+      "tipo": "Certificado de revisión por pares",
+      "fecha": "2026-12-11"
+    },
+    {
+      "id": "EPIC-2026-RV-0002",
+      "tipo": "Certificado de revisión por pares",
+      "fecha": "2026-12-11"
     }
   ]
 }
