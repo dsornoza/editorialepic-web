@@ -1,3 +1,24 @@
 {
-  "libros": []
+  "libros": [
+    {
+      "titulo": "Planificación de obras civiles: Equidad, participación ciudadana e inclusión",
+      "autores": [
+        "Daniel David Carvajal Rivadeneira",
+        "Angie Elizabeth Veliz Saltos",
+        "Freddy Humberto Guillén Morales",
+        "Axel Giovanni Yépez Von Lippke",
+        "Verónica Pilar Indacochea Narváez",
+        "Manuel Octavio Cordero Garcés",
+        "Ivanova Claribel Orejuela Mendoza",
+        "Daniel David Carvajal Aray"
+      ],
+      "anio": 2026,
+      "isbn": "978-9907-9644-0-0",
+      "doi": "10.5281/zenodo.25204811",
+      "zenodo": "https://zenodo.org/records/25204811",
+      "url": "https://editorialepic.com/libros/planificacion-de-obras-civiles/",
+      "pdf": "https://editorialepic.com/libros/planificacion-de-obras-civiles/978-9907-9644-0-0.pdf",
+      "portada": "/libros/planificacion-de-obras-civiles/portada.jpg"
+    }
+  ]
 }

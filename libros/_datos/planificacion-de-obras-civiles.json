@@ -1,0 +1,118 @@
+{
+  "publicar": true,
+  "slug": "planificacion-de-obras-civiles",
+  "idioma": "es",
+  "tipo": "Libro",
+  "coleccion": "Libros EPIC",
+  "titulo": "Planificación de obras civiles",
+  "subtitulo": "Equidad, participación ciudadana e inclusión",
+  "isbn": "978-9907-9644-0-0",
+  "doi": "10.5281/zenodo.25204811",
+  "zenodo": "https://zenodo.org/records/25204811",
+  "anio": 2026,
+  "fecha_publicacion": "2026-12-14",
+  "edicion": 1,
+  "paginas": 174,
+  "ciudad": "Jipijapa, Ecuador",
+  "editorial": "EPIC",
+  "autores": [
+    {
+      "nombres": "Daniel David",
+      "apellidos": "Carvajal Rivadeneira",
+      "orcid": "0000-0002-5288-5483",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Angie Elizabeth",
+      "apellidos": "Veliz Saltos",
+      "orcid": "0009-0001-6495-6568",
+      "afiliacion": "Universidad de Leiria e Oeste (ULO)",
+      "pais": "Portugal"
+    },
+    {
+      "nombres": "Freddy Humberto",
+      "apellidos": "Guillén Morales",
+      "orcid": "0000-0002-1463-7032",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Axel Giovanni",
+      "apellidos": "Yépez Von Lippke",
+      "orcid": "0009-0006-8729-3740",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Verónica Pilar",
+      "apellidos": "Indacochea Narváez",
+      "orcid": "0009-0009-1042-5196",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Manuel Octavio",
+      "apellidos": "Cordero Garcés",
+      "orcid": "0000-0002-4709-5874",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Ivanova Claribel",
+      "apellidos": "Orejuela Mendoza",
+      "orcid": "0009-0004-5266-0120",
+      "afiliacion": "Universidad Estatal del Sur de Manabí",
+      "pais": "Ecuador"
+    },
+    {
+      "nombres": "Daniel David",
+      "apellidos": "Carvajal Aray",
+      "orcid": "0009-0002-3807-8973",
+      "afiliacion": "Pontificia Universidad Católica de Manabí",
+      "pais": "Ecuador"
+    }
+  ],
+  "resumen": {
+    "es": "Las obras civiles definen de manera duradera quién accede a servicios, empleo y espacio público, y quién queda expuesto a riesgos. Este libro trata la planificación de la infraestructura como una decisión sobre equidad y examina con quién y bajo qué reglas se toma.\n\nEn seis capítulos aborda los fundamentos conceptuales y normativos de la equidad en la infraestructura; la participación ciudadana en el ciclo de vida de las obras públicas; el enfoque intercultural, la consulta previa y la integración de saberes de pueblos indígenas, afrodescendientes y comunidades rurales; la accesibilidad universal, la perspectiva de género y el diseño inclusivo; la identificación y medición de brechas territoriales; y la gobernanza, el financiamiento y la contratación con criterios de equidad.\n\nRecoge evidencia de América Latina y de otras regiones, con el caso ecuatoriano como ilustración. Se dirige a estudiantes de ingeniería civil, arquitectura y planificación territorial, a profesionales de la administración pública y la consultoría, y a organizaciones sociales.",
+    "en": "Civil works shape, for decades, who can reach services, jobs and public space, and who is left exposed to risk. This book treats infrastructure planning as a decision about equity and examines who takes that decision and under which rules.\n\nIts six chapters cover the conceptual and regulatory foundations of equity in infrastructure; citizen participation across the life cycle of public works; the intercultural approach, prior consultation and the integration of knowledge from Indigenous, Afro-descendant and rural communities; universal accessibility, gender and inclusive design; the identification and measurement of territorial gaps; and governance, financing and procurement with equity criteria.\n\nIt draws on evidence from Latin America and other regions, using the Ecuadorian case as an illustration. It is written for students of civil engineering, architecture and territorial planning, for public administration and consulting professionals, and for civil society organizations."
+  },
+  "palabras_clave": {
+    "es": [
+      "planificación de infraestructura",
+      "obras civiles",
+      "equidad",
+      "participación ciudadana",
+      "inclusión",
+      "accesibilidad universal",
+      "interculturalidad",
+      "brechas territoriales",
+      "gobernanza"
+    ],
+    "en": [
+      "infrastructure planning",
+      "civil works",
+      "equity",
+      "citizen participation",
+      "inclusion",
+      "universal accessibility",
+      "interculturality",
+      "territorial gaps",
+      "governance"
+    ]
+  },
+  "licencia": "CC-BY-4.0",
+  "revision_pares": {
+    "modalidad": "doble ciego",
+    "pares_externos": 2,
+    "fecha_aceptacion": "2026-12-11"
+  },
+  "portada": "portada.jpg",
+  "archivo": {
+    "nombre": "978-9907-9644-0-0.pdf",
+    "bytes": 1183819,
+    "formato": "PDF",
+    "sha256": "d0282a6e0190d8f60855d00c5fe1453f67056930fc9bb30b1dc6d729b2358999"
+  },
+  "fecha_actualizacion": "2026-12-14"
+}
