@@ -66,7 +66,7 @@
     {
       "id": "EPIC-2026-AR-0001",
       "tipo": "Certificado de arbitraje",
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-14",
       "titulo": "Planificación de Obras Civiles: Equidad, Participación Ciudadana e Inclusión",
       "autores": [
         "Daniel David Carvajal Rivadeneira",
@@ -77,7 +77,9 @@
         "Manuel Octavio Cordero Garcés",
         "Ivanova Claribel Orejuela Mendoza",
         "Daniel David Carvajal Aray"
-      ]
+      ],
+      "isbn": "978-9907-9644-0-0",
+      "doi": "10.5281/zenodo.25204811"
     },
     {
       "id": "EPIC-2026-RV-0001",
