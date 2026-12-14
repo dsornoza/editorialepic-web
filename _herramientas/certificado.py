@@ -25,9 +25,10 @@ TIPOS = {
     "AR": "Certificado de arbitraje",
     "PU": "Carta de publicación",
     "RV": "Certificado de revisión por pares",
+    "CP": "Constancia de revisión por pares externos",
     "CE": "Certificado de integrante del Consejo Editorial",
 }
-PATRON = re.compile(r"^EPIC-(\d{4})-(AC|AR|PU|RV|CE)-(\d{4})$")
+PATRON = re.compile(r"^EPIC-(\d{4})-(AC|AR|PU|RV|CE|CP)-(\d{4})$")
 
 
 def cargar(ruta):
@@ -127,7 +128,7 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
 
     n = sub.add_parser("nuevo", help="registra un certificado y genera su QR")
-    n.add_argument("--tipo", required=True, choices=sorted(TIPOS), help="AC, AR, PU, RV o CE")
+    n.add_argument("--tipo", required=True, choices=sorted(TIPOS), help="AC, AR, PU, RV, CE o CP")
     n.add_argument("--titular", default="", help="Solo CE: nombre del integrante del Consejo")
     n.add_argument("--titulo", default="")
     n.add_argument("--autores", default="", help='separados por ";"')

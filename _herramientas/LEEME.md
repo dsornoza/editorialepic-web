@@ -18,12 +18,13 @@ Formato: **`EPIC-AAAA-TT-NNNN`**
 | `AR` | Certificado de arbitraje |
 | `PU` | Carta de publicación |
 | `RV` | Certificado de revisión por pares (para revisores) |
+| `CP` | Constancia de revisión por pares externos (evidencia para el SIIES; se emite al publicar la obra) |
 | `CE` | Certificado de integrante del Consejo Editorial |
 
 Ejemplos: `EPIC-2026-AR-0001`, `EPIC-2026-PU-0014`, `EPIC-2027-RV-0003`.
 
 Reglas:
-- **Un código por documento.** Una obra genera tres: carta de aceptación, certificado de arbitraje y carta de publicación.
+- **Un código por documento.** Una obra genera cuatro: carta de aceptación, certificado de arbitraje, constancia de revisión por pares externos y carta de publicación.
 - Cada año el contador de cada tipo vuelve a `0001`.
 - **Un código nunca se reutiliza**, ni siquiera si el certificado se anula (queda reservado en `certificados.json`, en la lista `anulados`).
 - El código debe estar **escrito igual** en el documento, en el QR y en `certificados.json`.

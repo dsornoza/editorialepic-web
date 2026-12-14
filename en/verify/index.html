@@ -69,7 +69,7 @@
 (function () {
   var res = document.getElementById("resultado");
   var inp = document.getElementById("codigo");
-  var TIPOS_EN = {"Carta de aceptación": "Acceptance letter", "Certificado de arbitraje": "Peer review certificate", "Carta de publicación": "Publication letter", "Certificado de revisión por pares": "Peer reviewer certificate", "Certificado de integrante del Consejo Editorial": "Editorial Board member certificate"};
+  var TIPOS_EN = {"Carta de aceptación": "Acceptance letter", "Certificado de arbitraje": "Peer review certificate", "Carta de publicación": "Publication letter", "Certificado de revisión por pares": "Peer reviewer certificate", "Constancia de revisión por pares externos": "External peer review statement", "Certificado de integrante del Consejo Editorial": "Editorial Board member certificate"};
   var campos = [["Holder", "titular"], ["Title", "titulo"], ["Authors", "autores"], ["Date", "fecha"], ["Type", "tipo"], ["ISBN", "isbn"], ["DOI", "doi"]];
   function limpiar() { while (res.firstChild) res.removeChild(res.firstChild); }
   function mensaje(clase, titulo, texto) {
