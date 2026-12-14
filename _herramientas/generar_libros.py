@@ -747,6 +747,13 @@ def render_ficha(l):
     <div class="texto ficha-cuerpo">
 {seccion_resumen(l)}
 
+      <h2 id="leer">Leer en línea</h2>
+      <div class="visor-pdf" id="visor-pdf" data-pdf="{esc(a['nombre'])}" data-titulo="{esc(titulo)}">
+        <p class="visor-alt">Abre el libro en tu navegador o descárgalo:
+          <a href="{esc(a['nombre'])}" target="_blank" rel="noopener">abrir el PDF</a>
+          ({esc(a['formato'])} · {esc(tam)}).</p>
+      </div>
+
       <h2 id="datos">Datos de la publicación</h2>
       <dl class="datos">
 {datos}
@@ -804,6 +811,15 @@ def render_ficha(l):
     sel.hidden = false;
     botones.forEach(function (b) {{ b.addEventListener("click", function () {{ mostrar(b.dataset.idioma); }}); }});
     mostrar(botones[0].dataset.idioma);
+  }}
+  var visor = $("visor-pdf");
+  if (visor && navigator.pdfViewerEnabled) {{
+    var marco = document.createElement("iframe");
+    marco.src = visor.dataset.pdf + "#view=FitH&navpanes=0&pagemode=none";
+    marco.title = "Visor del PDF: " + visor.dataset.titulo;
+    marco.loading = "lazy";
+    visor.insertBefore(marco, visor.firstChild);
+    visor.classList.add("activo");
   }}
   var estado = $("estado-copia");
   function copiar(idBoton, obtener, mensaje) {{

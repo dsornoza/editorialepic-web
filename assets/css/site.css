@@ -296,6 +296,8 @@ section.marfil{background:var(--marfil);}
 .ficha-cuerpo{max-width:74ch;}
 .ficha-cuerpo h2{margin-top:48px;}
 .ficha-cuerpo .idioma-bloque h2{margin-top:0;}
+.visor-pdf iframe{display:block;width:100%;height:min(85vh,980px);border:1px solid var(--borde);border-radius:var(--radio);background:var(--marfil);}
+.visor-pdf.activo .visor-alt{font-size:14px;color:var(--pizarra);margin-top:10px;}
 .sub{font-family:var(--sans);font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--pizarra);margin:22px 0 10px;}
 .selector{display:inline-flex;border:1px solid var(--borde);border-radius:999px;padding:2px;margin-bottom:18px;}
 .selector[hidden]{display:none;}
@@ -350,7 +352,7 @@ button.btn.btn-borde:hover{background:var(--azul-tinta);color:#fff;}
   .ficha{display:block;}
   .ficha-lateral{position:static;display:block;margin-bottom:18px;}
   .portada{width:120px;box-shadow:none;}
-  .ficha-lateral .btns,.selector{display:none!important;}
+  .ficha-lateral .btns,.selector,.visor-pdf,#leer{display:none!important;}
   .idioma-bloque[hidden]{display:block!important;}
   .ficha-cuerpo{max-width:none;}
   .cita,.autor,.hash,.qr{break-inside:avoid;background:none;}

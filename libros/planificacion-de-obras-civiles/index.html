@@ -313,6 +313,13 @@
         <ul class="claves"><li>infrastructure planning</li><li>civil works</li><li>equity</li><li>citizen participation</li><li>inclusion</li><li>universal accessibility</li><li>interculturality</li><li>territorial gaps</li><li>governance</li></ul>
       </div>
 
+      <h2 id="leer">Leer en línea</h2>
+      <div class="visor-pdf" id="visor-pdf" data-pdf="978-9907-9644-0-0.pdf" data-titulo="Planificación de obras civiles: Equidad, participación ciudadana e inclusión">
+        <p class="visor-alt">Abre el libro en tu navegador o descárgalo:
+          <a href="978-9907-9644-0-0.pdf" target="_blank" rel="noopener">abrir el PDF</a>
+          (PDF · 1,2 MB).</p>
+      </div>
+
       <h2 id="datos">Datos de la publicación</h2>
       <dl class="datos">
         <dt>ISBN</dt><dd>978-9907-9644-0-0</dd>
@@ -398,6 +405,15 @@
     sel.hidden = false;
     botones.forEach(function (b) { b.addEventListener("click", function () { mostrar(b.dataset.idioma); }); });
     mostrar(botones[0].dataset.idioma);
+  }
+  var visor = $("visor-pdf");
+  if (visor && navigator.pdfViewerEnabled) {
+    var marco = document.createElement("iframe");
+    marco.src = visor.dataset.pdf + "#view=FitH&navpanes=0&pagemode=none";
+    marco.title = "Visor del PDF: " + visor.dataset.titulo;
+    marco.loading = "lazy";
+    visor.insertBefore(marco, visor.firstChild);
+    visor.classList.add("activo");
   }
   var estado = $("estado-copia");
   function copiar(idBoton, obtener, mensaje) {
