@@ -748,7 +748,7 @@ def render_ficha(l):
 {seccion_resumen(l)}
 
       <h2 id="leer">Leer en línea</h2>
-      <div class="visor-pdf" id="visor-pdf" data-pdf="{esc(a['nombre'])}" data-titulo="{esc(titulo)}">
+      <div class="visor-pdf" id="visor-pdf" data-pdf="/libros/{esc(l['slug'])}/{esc(a['nombre'])}" data-titulo="{esc(titulo)}">
         <p class="visor-alt">Abre el libro en tu navegador o descárgalo:
           <a href="{esc(a['nombre'])}" target="_blank" rel="noopener">abrir el PDF</a>
           ({esc(a['formato'])} · {esc(tam)}).</p>
@@ -813,9 +813,13 @@ def render_ficha(l):
     mostrar(botones[0].dataset.idioma);
   }}
   var visor = $("visor-pdf");
-  if (visor && navigator.pdfViewerEnabled) {{
+  if (visor) {{
+    // Visor PDF.js alojado en el sitio (/assets/pdfjs): funciona en cualquier navegador,
+    // también en celulares y aunque el navegador esté configurado para descargar los PDF.
     var marco = document.createElement("iframe");
-    marco.src = visor.dataset.pdf + "#view=FitH&navpanes=0&pagemode=none";
+    marco.src = "/assets/pdfjs/web/viewer.html?file=" + encodeURIComponent(visor.dataset.pdf) + "#zoom=page-width&pagemode=none";
+    marco.allow = "fullscreen";
+    marco.setAttribute("allowfullscreen", "");
     marco.title = "Visor del PDF: " + visor.dataset.titulo;
     marco.loading = "lazy";
     visor.insertBefore(marco, visor.firstChild);
